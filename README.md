@@ -40,7 +40,7 @@ Este projeto permitiu consolidar e aplicar conhecimentos teóricos e práticos e
 - **Infraestrutura Elétrica:** Proteções DC (fusíveis PV LF310PV, interruptor-seccionador-fusível L96200, disjuntor bipolar A9N61528, DST A9L40271), cabos solares H1Z2Z2-K de 4 $\text{mm}^2$ e elétrodo de terra em serpentina (10 m, cabo de cobre nu de 25 $\text{mm}^2$)
 
 ## Estrutura do Repositório
-- `Relatorio_Final.pdf`: Relatório técnico completo do projeto, cálculos, esquemas e resultados experimentais.
-- `Codigo/`: Códigos-fonte em C/C++ para Arduino (algoritmo MPPT, controlo do BMS e seguidor solar).
-- `Esquemas/`: Esquemas elétricos e ficheiros de projeto (ex.: KiCad) dos subcircuitos e instalações.
-- `Videos & Imagens/`: Fotografias do protótipo, capturas de osciloscópio, leituras série e renders da montagem.
+- `Relatorio.pdf`
+- `Caso de Estudo/`
+- `Dimensionamento Real/`
+- `Dimensionamento Teórico Sistema FV/`
