@@ -21,6 +21,9 @@ Este projeto permitiu consolidar e aplicar conhecimentos teóricos e práticos e
 
 ## Especificações Técnicas do Sistema
 
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/ca4d4a3c-7a7a-4d59-ab33-ea86fb31e3cd" />
+*Imagem meramente ilustrativa.
+
 ### 1. Protótipo Laboratorial (Prova de Conceito)
 - **Microcontrolador:** Arduino Uno R3 (ATmega328P)
 - **Estágio de Entrada e MPPT:**
