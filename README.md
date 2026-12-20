@@ -2,6 +2,9 @@
 
 Repositório dedicado ao projeto académico desenvolvido no âmbito da unidade curricular de **Projeto Temático em Eletrotecnia Industrial** da **Licenciatura em Eletrónica e Mecânica Industrial** na **ESTGA / Universidade de Aveiro**, concluído com a classificação final de **14 valores**.
 
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/ca4d4a3c-7a7a-4d59-ab33-ea86fb31e3cd" />
+*Imagem meramente ilustrativa.
+
 ## Autoria e Enquadramento
 - **Curso:** Licenciatura em Eletrónica e Mecânica Industrial
 - **Autores:** Gonçalo Figueira, André Garcia, Jesús Molina, Juliana Jesus e Rodrigo Cabral
@@ -20,9 +23,6 @@ Este projeto permitiu consolidar e aplicar conhecimentos teóricos e práticos e
 - **Simulação, Dimensionamento Elétrico e Ensaios:** Realizei simulações no PVGIS (TMY) para um caso de estudo residencial em Ílhavo, dimensionei proteções DC, cabos e elétrodo de terra segundo as RTIEBT, e validei o protótipo em laboratório com osciloscópio e multímetro.
 
 ## Especificações Técnicas do Sistema
-
-<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/ca4d4a3c-7a7a-4d59-ab33-ea86fb31e3cd" />
-*Imagem meramente ilustrativa.
 
 ### 1. Protótipo Laboratorial (Prova de Conceito)
 - **Microcontrolador:** Arduino Uno R3 (ATmega328P)
